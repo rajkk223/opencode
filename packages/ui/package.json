@@ -22,7 +22,7 @@
   },
   "scripts": {
     "typecheck": "tsgo --noEmit",
-    "dev": "node init && vite",
+    "dev": "vite",
     "generate:tailwind": "bun run script/tailwind.ts"
   },
   "devDependencies": {
