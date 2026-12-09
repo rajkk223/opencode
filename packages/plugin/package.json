@@ -6,7 +6,7 @@
   "license": "MIT",
   "scripts": {
     "typecheck": "tsgo --noEmit",
-    "build": "node init && tsc"
+    "build": "tsc"
   },
   "exports": {
     ".": "./src/index.ts",
